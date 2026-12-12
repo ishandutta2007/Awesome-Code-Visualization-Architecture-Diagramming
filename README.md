@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Eraser.io](https://eraser.io)**  
-
-  Technical design and diagram-as-code platform for engineering teams combining AI architecture generation, markdown docs, and real-time canvas collaboration.
-
-
-
-- **[Lucidchart (Lucidscale)](https://lucidchart.com)**  
-
-  Enterprise intelligent diagramming and cloud architecture visualization suite with live AWS, Azure, and GCP infrastructure auto-layout.
-
-
-
-- **[Miro](https://miro.com)**  
-
-  Collaborative visual workspace offering technical architecture templates, AWS/Azure icon libraries, sequence diagramming, and AI-assisted system mapping.
-
-
-
-- **[IcePanel](https://icepanel.io)**  
-
-  Collaborative C4 model architecture diagramming and modeling platform designed to align product and engineering teams around layered system views.
-
-
-
-- **[Mermaid Chart](https://mermaidchart.com)**  
-
-  Hosted collaborative workspace and AI diagramming editor built around the open-source Mermaid.js text-to-diagram syntax.
-
-
-
-- **[Cloudcraft (by Datadog)](https://cloudcraft.co)**  
-
-  Isometric 3D cloud architecture diagramming tool that scans live AWS and Azure environments to visualize topology, security groups, and cost estimates.
-
-
-
-- **[Structurizr Cloud](https://structurizr.com)**  
-
-  Hosted tooling built around the C4 model enabling teams to create, share, and version multiple software architecture views from a single DSL workspace.
-
-
-
-- **[Excalidraw+](https://excalidraw.com)**  
-
-  Commercial cloud collaboration tier for Excalidraw featuring shared team workspaces, unlimited cloud scene storage, and real-time multiplayer rooms.
-
-
-
-- **[Whimsical](https://whimsical.com)**  
-
-  Fast, clean visual collaboration suite combining flowcharts, sequence diagrams, wireframes, and AI-generated system diagrams.
-
-
-
-- **[diagrams.net / Draw.io (Confluence & Cloud Integrations)](https://diagrams.net)**  
-
-  Browser-based diagramming application deeply integrated with Google Drive, OneDrive, GitHub, and Atlassian Confluence for technical blueprints.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cloudcraft (by Datadog)](https://cloudcraft.co)** | Isometric 3D cloud architecture diagramming tool that scans live AWS and Azure environments to visualize topology, security groups, and cost estimates. | **$0/mo** (included with any Datadog account; Datadog Infrastructure Pro starts at **$15/host/mo**) | Unlimited Cloudcraft maps & team members; tied to Datadog Free tier (**5 hosts**, **1-day** metric retention) | **~$63B–$67B** market cap; **~$4.52B** projected FY2026 revenue (Datadog, NASDAQ: DDOG) |
+| **[Lucidchart (Lucidscale)](https://lucidchart.com)** | Enterprise intelligent diagramming and cloud architecture visualization suite with live AWS, Azure, and GCP infrastructure auto-layout. | **$9/mo** Individual (annual) or **$15/mo** (monthly); Team **$10/user/mo** (annual, min 3 users) | **3 editable documents**, **60–75 shapes** per document, ~100 basic templates | **~$3B** valuation; **~$140M–$150M+** est. ARR (Lucid Software) |
+| **[Miro](https://miro.com)** | Collaborative visual workspace offering technical architecture templates, AWS/Azure icon libraries, sequence diagramming, and AI-assisted system mapping. | **$8/member/mo** Starter (annual) or **$10/member/mo** (monthly) | **3 active editable boards**, unlimited team members, no private boards, limited Miro AI credits | **~$1.79B** equity value (Bending Spoons acquisition; $17.5B peak in 2022); **~$600M** ARR |
+| **[Whimsical](https://whimsical.com)** | Fast, clean visual collaboration suite combining flowcharts, sequence diagrams, wireframes, and AI-generated system diagrams. | **$10/editor/mo** Pro (annual) or **$12/editor/mo** (monthly) | **50 new board objects/mo**, **50 new doc blocks/mo**, **1 GB** storage, **7-day** version history, 2 workspaces | Private (~$30M funding); **~$7.4M** est. ARR |
+| **[Eraser.io](https://eraser.io)** | Technical design and diagram-as-code platform for engineering teams combining AI architecture generation, markdown docs, and real-time canvas collaboration. | **~$45/member/mo** Business (annual) or **$60/member/mo** (monthly) | **3 files**, **3 AI credits** total, **7-day** version history, no Git/data source integrations | Private ($4M–$6.75M seed funding); **~$2.5M–$2.8M** est. ARR |
+| **[Mermaid Chart](https://mermaidchart.com)** | Hosted collaborative workspace and AI diagramming editor built around the open-source Mermaid.js text-to-diagram syntax. | **$10/user/mo** Plus (annual); **$20/user/mo** Premium (annual) | **3–5 diagrams**, ~**5 AI prompts/day**, low-res/watermarked exports | Private ($7.5M seed funding); **~$2.6M** est. ARR |
+| **[Excalidraw+](https://excalidraw.com)** | Commercial cloud collaboration tier for Excalidraw featuring shared team workspaces, unlimited cloud scene storage, and real-time multiplayer rooms. | **$6/user/mo** (annual) or **$7/user/mo** (monthly) | Core `excalidraw.com` free forever: unlimited local drawings, **browser-only storage** (no cloud sync), ~**10 AI requests/day** | Private / bootstrapped (Excalidraw s.r.o.); **~$940K+** est. ARR |
+| **[IcePanel](https://icepanel.io)** | Collaborative C4 model architecture diagramming and modeling platform designed to align product and engineering teams around layered system views. | **$40/editor/mo** Growth (annual) | **1 editor**, unlimited viewers, **100 model objects**, unlimited diagrams, 2 tag groups, 1 flow/diagram | Private ($500K YC seed); **~$440K** est. ARR |
+| **[diagrams.net / Draw.io](https://diagrams.net)** | Browser-based diagramming application deeply integrated with Google Drive, OneDrive, GitHub, and Atlassian Confluence for technical blueprints. | **$0** standalone web/desktop; Confluence/Jira app **$0** up to 10 users, then tiered per-user pricing (11+ users) | Standalone app has **no limits**; Confluence integration free for **up to 10 users** | Private / bootstrapped (JGraph Ltd.); undisclosed revenue (profitable, top Atlassian Marketplace vendor) |
+| **[Structurizr Cloud](https://structurizr.com)** | Hosted tooling built around the C4 model enabling teams to create, share, and version multiple software architecture views from a single DSL workspace. | Cloud **EOL (Sept 30, 2026)**; self-hosted Server starts at **£300/mo** (1–20 users) | Cloud service discontinued; **Structurizr DSL/CLI/Lite** remain free & open-source for local use | Defunct (Cloud shut down Sept 30, 2026; transitioned to local/self-hosted tooling) |
 
 
 
