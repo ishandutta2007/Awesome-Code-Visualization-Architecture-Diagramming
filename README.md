@@ -1,46 +1,52 @@
-# Awesome-Code-Visualization-Architecture-Diagramming
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Code Visualization and Architecture Diagramming Banner" width="100%" />
+</p>
 
-## Top Code Visualization & Architecture Diagramming Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🎨 Awesome Code Visualization & Architecture Diagramming
 
+## 🚀 Top Code Visualization, Diagrams-as-Code & Software Architecture Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Diagrams-as-Code, C4 Software Architecture Modeling, Cloud Infrastructure Visualization & AI Codebase Mapping*  
-
+*Focused on Diagrams-as-Code, C4 Software Architecture Modeling, Cloud Infrastructure Visualization, Static Dependency Graphs & AI Codebase Mapping*  
 **Last updated: December 2026**
-
-
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Code Visualization & Architecture Diagramming**. These tools generate interactive system architecture diagrams, C4 models, sequence and ER diagrams, cloud topology maps, and AI-synthesized repository visualizations directly from source code, declarative DSLs, and infinite canvases.
 
+**Popular Examples:** Cloudcraft (by Datadog), Lucidchart, Miro, Whimsical, Eraser.io, Mermaid Chart, Excalidraw+, IcePanel, Draw.io, Mermaid, D2, and GitDiagram.
 
+**Open-source emphasis:** Expanded with major active projects for **Diagrams-as-Code**, **interactive whiteboarding**, **automated GitHub repo-to-diagram generation**, **Terraform/cloud infrastructure mapping**, and **static codebase dependency graphs** — ideal for software architects, platform engineers, DevOps teams, and technical leads keeping documentation synchronized with code.
 
-**Examples** include Eraser.io, Lucidchart, IcePanel, Miro, Whimsical, Mermaid Chart, Structurizr Cloud, Cloudcraft, Draw.io, Excalidraw+, and GitDiagram (the category leaders). 
+Contributions welcome! Open a PR to add or update entries.
 
+---
 
+## 📑 Table of Contents
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for Diagrams-as-Code, interactive whiteboarding, automated GitHub repo-to-diagram generation, Terraform/cloud infrastructure mapping, and static codebase dependency graphs — ideal for software architects, platform engineers, and technical leads keeping documentation synchronized with code.
+- [🌐 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
+## 🌐 Sector Overview & Market Dynamics
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+The **code visualization and architecture diagramming sector** sits at the intersection of the multi-billion-dollar **DevOps/Code Quality tools market** (over $3B+ in North America alone) and the **$10B+ broader data visualization ecosystem**, experiencing rapid growth driven by microservices complexity and AI-generated code comprehension debt. The market is **highly fragmented** rather than winner-take-all: developers split across diagrams-as-code DSLs, static AST/dependency analyzers, and infinite canvases, while larger enterprise consolidation occurs primarily in adjacent APM (e.g., Datadog) and general whiteboarding suites (e.g., Miro, Lucidchart).
 
+---
 
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,180 +61,121 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[diagrams.net / Draw.io](https://diagrams.net)** | Browser-based diagramming application deeply integrated with Google Drive, OneDrive, GitHub, and Atlassian Confluence for technical blueprints. | **$0** standalone web/desktop; Confluence/Jira app **$0** up to 10 users, then tiered per-user pricing (11+ users) | Standalone app has **no limits**; Confluence integration free for **up to 10 users** | Private / bootstrapped (JGraph Ltd.); undisclosed revenue (profitable, top Atlassian Marketplace vendor) |
 | **[Structurizr Cloud](https://structurizr.com)** | Hosted tooling built around the C4 model enabling teams to create, share, and version multiple software architecture views from a single DSL workspace. | Cloud **EOL (Sept 30, 2026)**; self-hosted Server starts at **£300/mo** (1–20 users) | Cloud service discontinued; **Structurizr DSL/CLI/Lite** remain free & open-source for local use | Defunct (Cloud shut down Sept 30, 2026; transitioned to local/self-hosted tooling) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.*
 
-
-
-- **[Mermaid](https://github.com)**  
-
-  JavaScript-based diagramming and charting tool that renders Markdown-inspired text definitions into flowcharts, sequence, C4, ER, and architecture diagrams.
-
-
-
-- **[Excalidraw](https://github.com)**  
-
+- **[Excalidraw](https://github.com/excalidraw/excalidraw)** [![GitHub stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
   Virtual hand-drawn style whiteboard and architecture sketching canvas featuring end-to-end encryption, real-time collaboration, and custom component libraries.
 
+- **[Mermaid](https://github.com/mermaid-js/mermaid)** [![GitHub stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
+  JavaScript-based diagramming and charting tool that renders Markdown-inspired text definitions into flowcharts, sequence, C4, ER, and architecture diagrams.
 
-
-- **[Draw.io (jgraph/drawio)](https://github.com)**  
-
-  Industry-standard open-source diagramming application supporting UML, BPMN, network topologies, and cloud architecture stencils locally or via self-hosted Docker.
-
-
-
-- **[D2 (Terrastruct)](https://github.com)**  
-
-  Modern declarative diagram scripting language that turns readable text into clean, auto-laid-out software architecture diagrams with Tala, Dagre, and ELK engines.
-
-
-
-- **[Diagrams (mingrammer/diagrams)](https://github.com)**  
-
-  "Diagram as Code" Python library allowing engineers to prototype and version-control AWS, GCP, Azure, Kubernetes, and on-prem architectures in pure Python.
-
-
-
-- **[PlantUML](https://github.com)**  
-
-  Battle-tested open-source tool generating UML sequence, class, component, deployment, and C4 architecture diagrams from concise plain-text descriptions.
-
-
-
-- **[TLDraw](https://github.com)**  
-
+- **[TLDraw](https://github.com/tldraw/tldraw)** [![GitHub stars](https://img.shields.io/github/stars/tldraw/tldraw?style=social&color=white)](https://github.com/tldraw/tldraw/stargazers)  
   Infinite canvas SDK and collaborative whiteboarding engine widely used for custom developer diagramming tools and AI visual code sketching.
 
+- **[Diagrams (mingrammer/diagrams)](https://github.com/mingrammer/diagrams)** [![GitHub stars](https://img.shields.io/github/stars/mingrammer/diagrams?style=social&color=white)](https://github.com/mingrammer/diagrams/stargazers)  
+  "Diagram as Code" Python library allowing engineers to prototype and version-control AWS, GCP, Azure, Kubernetes, and on-prem architectures in pure Python.
 
+- **[Repomix](https://github.com/yamadashy/repomix)** [![GitHub stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social&color=white)](https://github.com/yamadashy/repomix/stargazers)  
+  Repository packing and code-structure extraction tool frequently paired with LLMs to synthesize accurate codebase architecture diagrams.
 
-- **[GitDiagram (ahmedkhaleel2004/gitdiagram)](https://github.com)**  
+- **[Tree-sitter](https://github.com/tree-sitter/tree-sitter)** [![GitHub stars](https://img.shields.io/github/stars/tree-sitter/tree-sitter?style=social&color=white)](https://github.com/tree-sitter/tree-sitter/stargazers)  
+  Incremental AST parsing library powering static code analysis, symbol extraction, and custom codebase call-graph visualizers.
 
+- **[D2 (Terrastruct)](https://github.com/terrastruct/d2)** [![GitHub stars](https://img.shields.io/github/stars/terrastruct/d2?style=social&color=white)](https://github.com/terrastruct/d2/stargazers)  
+  Modern declarative diagram scripting language that turns readable text into clean, auto-laid-out software architecture diagrams with Tala, Dagre, and ELK engines.
+
+- **[GitDiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** [![GitHub stars](https://img.shields.io/github/stars/ahmedkhaleel2004/gitdiagram?style=social&color=white)](https://github.com/ahmedkhaleel2004/gitdiagram/stargazers)  
   Open-source AI tool that converts any public or private GitHub repository into an interactive, clickable system architecture diagram in seconds.
 
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+  Database DevOps and schema management platform with built-in ER diagram visualization and schema change tracking.
 
+- **[PlantUML](https://github.com/plantuml/plantuml)** [![GitHub stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
+  Battle-tested open-source tool generating UML sequence, class, component, deployment, and C4 architecture diagrams from concise plain-text descriptions.
 
-- **[Structurizr Lite & DSL](https://github.com)**  
+- **[Madge](https://github.com/pahen/madge)** [![GitHub stars](https://img.shields.io/github/stars/pahen/madge?style=social&color=white)](https://github.com/pahen/madge/stargazers)  
+  Developer tool for generating visual dependency graphs and detecting circular dependencies in CommonJS, AMD, and ES modules.
 
-  Open-source C4 model tooling and standalone Docker web app for defining software architecture models as text and rendering synchronized system context and container views.
+- **[Draw.io (jgraph/drawio)](https://github.com/jgraph/drawio)** [![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=social&color=white)](https://github.com/jgraph/drawio/stargazers)  
+  Industry-standard open-source diagramming application supporting UML, BPMN, network topologies, and cloud architecture stencils locally or via self-hosted Docker.
 
-
-
-- **[LikeC4](https://github.com)**  
-
-  Architecture-as-code modeling tool and Vite/React viewer built on C4 principles that compiles `.c4` DSL files into interactive, live-reloading architecture diagrams.
-
-
-
-- **[Kroki](https://github.com)**  
-
-  Unified open-source API gateway converting plain-text diagram definitions across 20+ engines (Mermaid, PlantUML, D2, Graphviz, C4, Structurizr) into SVG/PNG.
-
-
-
-- **[Graphviz](https://gitlab.com)**  
-
-  Foundational open-source graph visualization software representing structural code dependencies and directed networks via the DOT language.
-
-
-
-- **[Code2flow](https://github.com)**  
-
-  Static call-graph generator converting Python, JavaScript, Ruby, and PHP codebases into clean, readable function dependency flowcharts.
-
-
-
-- **[Dependency Cruiser](https://github.com)**  
-
+- **[Dependency Cruiser](https://github.com/sverweij/dependency-cruiser)** [![GitHub stars](https://img.shields.io/github/stars/sverweij/dependency-cruiser?style=social&color=white)](https://github.com/sverweij/dependency-cruiser/stargazers)  
   JavaScript, TypeScript, and CoffeeScript dependency validator and visualizer outputting interactive SVG/HTML module architecture graphs.
 
-
-
-- **[Inframap](https://github.com)**  
-
-  Open-source CLI reading Terraform `.tfstate` or HCL files to generate clean, human-readable cloud infrastructure architecture diagrams.
-
-
-
-- **[Rover](https://github.com)**  
-
-  Interactive Terraform visualizer that parses execution plans and state files into a navigable web UI of cloud resources and dependencies.
-
-
-
-- **[C4-PlantUML](https://github.com)**  
-
+- **[C4-PlantUML](https://github.com/plantuml-stdlib/C4-PlantUML)** [![GitHub stars](https://img.shields.io/github/stars/plantuml-stdlib/C4-PlantUML?style=social&color=white)](https://github.com/plantuml-stdlib/C4-PlantUML/stargazers)  
   Open-source standard library extending PlantUML with expressive macros for Context, Container, Component, and Dynamic C4 architecture diagrams.
 
+- **[LikeC4](https://github.com/likec4/likec4)** [![GitHub stars](https://img.shields.io/github/stars/likec4/likec4?style=social&color=white)](https://github.com/likec4/likec4/stargazers)  
+  Architecture-as-code modeling tool and Vite/React viewer built on C4 principles that compiles `.c4` DSL files into interactive, live-reloading architecture diagrams.
 
+- **[Code2flow](https://github.com/scottrogowski/code2flow)** [![GitHub stars](https://img.shields.io/github/stars/scottrogowski/code2flow?style=social&color=white)](https://github.com/scottrogowski/code2flow/stargazers)  
+  Static call-graph generator converting Python, JavaScript, Ruby, and PHP codebases into clean, readable function dependency flowcharts.
 
-- **[FossFLOW / Isoflow](https://github.com)**  
+- **[Kroki](https://github.com/yuzutech/kroki)** [![GitHub stars](https://img.shields.io/github/stars/yuzutech/kroki?style=social&color=white)](https://github.com/yuzutech/kroki/stargazers)  
+  Unified open-source API gateway converting plain-text diagram definitions across 20+ engines (Mermaid, PlantUML, D2, Graphviz, C4, Structurizr) into SVG/PNG.
 
-  Open-source React library and self-hosted web app for creating crisp isometric 3D network and cloud infrastructure diagrams.
+- **[tbls](https://github.com/k1LoW/tbls)** [![GitHub stars](https://img.shields.io/github/stars/k1LoW/tbls?style=social&color=white)](https://github.com/k1LoW/tbls/stargazers)  
+  CI-friendly database documentation tool that automatically generates ER diagrams and schema docs in Markdown/SVG from live databases.
 
+- **[Rover](https://github.com/im2nguyen/rover)** [![GitHub stars](https://img.shields.io/github/stars/im2nguyen/rover?style=social&color=white)](https://github.com/im2nguyen/rover/stargazers)  
+  Interactive Terraform visualizer that parses execution plans and state files into a navigable web UI of cloud resources and dependencies.
 
+- **[Pydeps](https://github.com/thebjorn/pydeps)** [![GitHub stars](https://img.shields.io/github/stars/thebjorn/pydeps?style=social&color=white)](https://github.com/thebjorn/pydeps/stargazers)  
+  Python module dependency visualization tool that generates clean dependency graphs using Graphviz.
 
-- **[GitNexus / Repomix + Mermaid Workflows](https://github.com)**  
+- **[Inframap](https://github.com/cycloidio/inframap)** [![GitHub stars](https://img.shields.io/github/stars/cycloidio/inframap?style=social&color=white)](https://github.com/cycloidio/inframap/stargazers)  
+  Open-source CLI reading Terraform `.tfstate` or HCL files to generate clean, human-readable cloud infrastructure architecture diagrams.
 
-  Repository packing and code-structure extraction tooling frequently paired with LLMs to synthesize accurate codebase architecture diagrams.
+- **[SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler)** [![GitHub stars](https://img.shields.io/github/stars/schemacrawler/SchemaCrawler?style=social&color=white)](https://github.com/schemacrawler/SchemaCrawler/stargazers)  
+  Free database schema discovery and comprehension tool that generates ER diagrams and dependency graphs.
 
+- **[Isoflow](https://github.com/markmanx/isoflow)** [![GitHub stars](https://img.shields.io/github/stars/markmanx/isoflow?style=social&color=white)](https://github.com/markmanx/isoflow/stargazers)  
+  Open-source React library for creating crisp isometric 3D network and cloud infrastructure diagrams.
 
+- **[Graphviz](https://gitlab.com/graphviz/graphviz)**  
+  Foundational open-source graph visualization software (hosted on GitLab) representing structural code dependencies and directed networks via the DOT language.
 
-### Additional Strong Open-Source Options
-
-
-
-- **[Bytebase / SchemaCrawler](https://github.com)** and **[tbls](https://github.com)** for automated database ER diagram generation from live schemas.
-
-- **[Madge](https://github.com)** for generating visual dependency graphs and detecting circular dependencies in CommonJS, AMD, and ES modules.
-
-- **[Pydeps](https://github.com)** for visualizing Python module dependency hierarchies with Graphviz.
-
-- **[Sourcegraph / Tree-sitter](https://github.com)** for AST-level static code parsing powering custom codebase call-graph visualizers.
-
-- Many community **GitHub Actions + Mermaid/D2** workflows for automatically regenerating architecture SVGs on every pull request.
-
-
-
-**Frameworks for building custom systems**: Combine **LikeC4** or **D2**, **Kroki** (unified rendering), **Tree-sitter / Dependency Cruiser** (static code analysis), and **Excalidraw** for living, version-controlled software architecture documentation.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- AI-generated codebase diagrams should be reviewed by system architects to verify runtime boundaries, security zones, and asynchronous data flows.
-
-- Self-hosted diagramming servers and repo-to-diagram tools processing private repositories require proper authentication, secret redaction, and access controls.
-
-
+**Frameworks for building custom systems:** Combine **LikeC4** or **D2**, **Kroki** (unified rendering), **Tree-sitter / Dependency Cruiser** (static code analysis), and **Excalidraw** for living, version-controlled software architecture documentation.
 
 ---
 
+## 🤝 How to Contribute
 
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Code Visualization & Architecture Diagramming**! 🙏  
+If this curated list helped you discover a new tool or workflow, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to customize for your team
+- 📢 **Sharing** it with fellow engineers and architects
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- AI-generated codebase diagrams should be reviewed by system architects to verify runtime boundaries, security zones, and asynchronous data flows.
+- Self-hosted diagramming servers and repo-to-diagram tools processing private repositories require proper authentication, secret redaction, and access controls.
+
+---
 
 **Made for software architects, platform engineers, tech leads, and open-source maintainers.**  
-
 Let's keep software architecture diagrams alive, version-controlled, and synchronized with code.

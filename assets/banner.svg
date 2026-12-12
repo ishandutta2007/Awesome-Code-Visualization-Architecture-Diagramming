@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Code Visualization and Architecture Diagramming Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#020617" flood-opacity="0.9"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="110" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;135;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;185;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Architecture Flow Lines & Nodes (Background) -->
+  <g opacity="0.65">
+    <path d="M 80 250 Q 260 190 420 255 T 780 245 T 1120 230" fill="none" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 100 65 Q 320 40 540 70 T 940 55 T 1130 85" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="48" dur="5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Left Architecture Nodes -->
+    <rect x="64" y="48" width="84" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.6"/>
+    <text x="106" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7dd3fc" text-anchor="middle">AST / Code</text>
+
+    <rect x="54" y="232" width="96" height="34" rx="8" fill="#0f172a" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.6"/>
+    <text x="102" y="253" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#a5b4fc" text-anchor="middle">DSL / C4</text>
+
+    <!-- Right Architecture Nodes -->
+    <rect x="1044" y="54" width="94" height="34" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1.2" stroke-opacity="0.6"/>
+    <text x="1091" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e9d5ff" text-anchor="middle">Cloud Map</text>
+
+    <rect x="1032" y="220" width="108" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.6"/>
+    <text x="1086" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7dd3fc" text-anchor="middle">Live Canvas</text>
+
+    <!-- Pulsing Connector Dots -->
+    <circle cx="420" cy="255" r="4" fill="#38bdf8">
+      <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="780" cy="245" r="4" fill="#c084fc">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g filter="url(#textShadow)">
+    <text x="600" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="-0.5">
+      Awesome Code Visualization
+    </text>
+    <text x="600" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#38bdf8" text-anchor="middle" letter-spacing="-0.3">
+      &amp; Architecture Diagramming
+    </text>
+    <text x="600" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1" text-anchor="middle">
+      Diagrams-as-Code • C4 Modeling • Cloud Topology • AI Codebase Mapping
+    </text>
+  </g>
+</svg>
