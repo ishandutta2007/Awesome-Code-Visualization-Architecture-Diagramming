@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Code-Visualization-Architecture-Diagramming/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -65,75 +65,75 @@ The **code visualization and architecture diagramming sector** sits at the inter
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.*
 
-- **[Excalidraw](https://github.com/excalidraw/excalidraw)** [![GitHub stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
+- **[Excalidraw](https://github.com/excalidraw/excalidraw)** [![GitHub_Stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
   Virtual hand-drawn style whiteboard and architecture sketching canvas featuring end-to-end encryption, real-time collaboration, and custom component libraries.
 
-- **[Mermaid](https://github.com/mermaid-js/mermaid)** [![GitHub stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
+- **[Mermaid](https://github.com/mermaid-js/mermaid)** [![GitHub_Stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
   JavaScript-based diagramming and charting tool that renders Markdown-inspired text definitions into flowcharts, sequence, C4, ER, and architecture diagrams.
 
-- **[TLDraw](https://github.com/tldraw/tldraw)** [![GitHub stars](https://img.shields.io/github/stars/tldraw/tldraw?style=social&color=white)](https://github.com/tldraw/tldraw/stargazers)  
+- **[TLDraw](https://github.com/tldraw/tldraw)** [![GitHub_Stars](https://img.shields.io/github/stars/tldraw/tldraw?style=social&color=white)](https://github.com/tldraw/tldraw/stargazers)  
   Infinite canvas SDK and collaborative whiteboarding engine widely used for custom developer diagramming tools and AI visual code sketching.
 
-- **[Diagrams (mingrammer/diagrams)](https://github.com/mingrammer/diagrams)** [![GitHub stars](https://img.shields.io/github/stars/mingrammer/diagrams?style=social&color=white)](https://github.com/mingrammer/diagrams/stargazers)  
+- **[Diagrams (mingrammer/diagrams)](https://github.com/mingrammer/diagrams)** [![GitHub_Stars](https://img.shields.io/github/stars/mingrammer/diagrams?style=social&color=white)](https://github.com/mingrammer/diagrams/stargazers)  
   "Diagram as Code" Python library allowing engineers to prototype and version-control AWS, GCP, Azure, Kubernetes, and on-prem architectures in pure Python.
 
-- **[Repomix](https://github.com/yamadashy/repomix)** [![GitHub stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social&color=white)](https://github.com/yamadashy/repomix/stargazers)  
+- **[Repomix](https://github.com/yamadashy/repomix)** [![GitHub_Stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social&color=white)](https://github.com/yamadashy/repomix/stargazers)  
   Repository packing and code-structure extraction tool frequently paired with LLMs to synthesize accurate codebase architecture diagrams.
 
-- **[Tree-sitter](https://github.com/tree-sitter/tree-sitter)** [![GitHub stars](https://img.shields.io/github/stars/tree-sitter/tree-sitter?style=social&color=white)](https://github.com/tree-sitter/tree-sitter/stargazers)  
+- **[Tree-sitter](https://github.com/tree-sitter/tree-sitter)** [![GitHub_Stars](https://img.shields.io/github/stars/tree-sitter/tree-sitter?style=social&color=white)](https://github.com/tree-sitter/tree-sitter/stargazers)  
   Incremental AST parsing library powering static code analysis, symbol extraction, and custom codebase call-graph visualizers.
 
-- **[D2 (Terrastruct)](https://github.com/terrastruct/d2)** [![GitHub stars](https://img.shields.io/github/stars/terrastruct/d2?style=social&color=white)](https://github.com/terrastruct/d2/stargazers)  
+- **[D2 (Terrastruct)](https://github.com/terrastruct/d2)** [![GitHub_Stars](https://img.shields.io/github/stars/terrastruct/d2?style=social&color=white)](https://github.com/terrastruct/d2/stargazers)  
   Modern declarative diagram scripting language that turns readable text into clean, auto-laid-out software architecture diagrams with Tala, Dagre, and ELK engines.
 
-- **[GitDiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** [![GitHub stars](https://img.shields.io/github/stars/ahmedkhaleel2004/gitdiagram?style=social&color=white)](https://github.com/ahmedkhaleel2004/gitdiagram/stargazers)  
+- **[GitDiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** [![GitHub_Stars](https://img.shields.io/github/stars/ahmedkhaleel2004/gitdiagram?style=social&color=white)](https://github.com/ahmedkhaleel2004/gitdiagram/stargazers)  
   Open-source AI tool that converts any public or private GitHub repository into an interactive, clickable system architecture diagram in seconds.
 
-- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub_Stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
   Database DevOps and schema management platform with built-in ER diagram visualization and schema change tracking.
 
-- **[PlantUML](https://github.com/plantuml/plantuml)** [![GitHub stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
+- **[PlantUML](https://github.com/plantuml/plantuml)** [![GitHub_Stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
   Battle-tested open-source tool generating UML sequence, class, component, deployment, and C4 architecture diagrams from concise plain-text descriptions.
 
-- **[Madge](https://github.com/pahen/madge)** [![GitHub stars](https://img.shields.io/github/stars/pahen/madge?style=social&color=white)](https://github.com/pahen/madge/stargazers)  
+- **[Madge](https://github.com/pahen/madge)** [![GitHub_Stars](https://img.shields.io/github/stars/pahen/madge?style=social&color=white)](https://github.com/pahen/madge/stargazers)  
   Developer tool for generating visual dependency graphs and detecting circular dependencies in CommonJS, AMD, and ES modules.
 
-- **[Draw.io (jgraph/drawio)](https://github.com/jgraph/drawio)** [![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=social&color=white)](https://github.com/jgraph/drawio/stargazers)  
+- **[Draw.io (jgraph/drawio)](https://github.com/jgraph/drawio)** [![GitHub_Stars](https://img.shields.io/github/stars/jgraph/drawio?style=social&color=white)](https://github.com/jgraph/drawio/stargazers)  
   Industry-standard open-source diagramming application supporting UML, BPMN, network topologies, and cloud architecture stencils locally or via self-hosted Docker.
 
-- **[Dependency Cruiser](https://github.com/sverweij/dependency-cruiser)** [![GitHub stars](https://img.shields.io/github/stars/sverweij/dependency-cruiser?style=social&color=white)](https://github.com/sverweij/dependency-cruiser/stargazers)  
+- **[Dependency Cruiser](https://github.com/sverweij/dependency-cruiser)** [![GitHub_Stars](https://img.shields.io/github/stars/sverweij/dependency-cruiser?style=social&color=white)](https://github.com/sverweij/dependency-cruiser/stargazers)  
   JavaScript, TypeScript, and CoffeeScript dependency validator and visualizer outputting interactive SVG/HTML module architecture graphs.
 
-- **[C4-PlantUML](https://github.com/plantuml-stdlib/C4-PlantUML)** [![GitHub stars](https://img.shields.io/github/stars/plantuml-stdlib/C4-PlantUML?style=social&color=white)](https://github.com/plantuml-stdlib/C4-PlantUML/stargazers)  
+- **[C4-PlantUML](https://github.com/plantuml-stdlib/C4-PlantUML)** [![GitHub_Stars](https://img.shields.io/github/stars/plantuml-stdlib/C4-PlantUML?style=social&color=white)](https://github.com/plantuml-stdlib/C4-PlantUML/stargazers)  
   Open-source standard library extending PlantUML with expressive macros for Context, Container, Component, and Dynamic C4 architecture diagrams.
 
-- **[LikeC4](https://github.com/likec4/likec4)** [![GitHub stars](https://img.shields.io/github/stars/likec4/likec4?style=social&color=white)](https://github.com/likec4/likec4/stargazers)  
+- **[LikeC4](https://github.com/likec4/likec4)** [![GitHub_Stars](https://img.shields.io/github/stars/likec4/likec4?style=social&color=white)](https://github.com/likec4/likec4/stargazers)  
   Architecture-as-code modeling tool and Vite/React viewer built on C4 principles that compiles `.c4` DSL files into interactive, live-reloading architecture diagrams.
 
-- **[Code2flow](https://github.com/scottrogowski/code2flow)** [![GitHub stars](https://img.shields.io/github/stars/scottrogowski/code2flow?style=social&color=white)](https://github.com/scottrogowski/code2flow/stargazers)  
+- **[Code2flow](https://github.com/scottrogowski/code2flow)** [![GitHub_Stars](https://img.shields.io/github/stars/scottrogowski/code2flow?style=social&color=white)](https://github.com/scottrogowski/code2flow/stargazers)  
   Static call-graph generator converting Python, JavaScript, Ruby, and PHP codebases into clean, readable function dependency flowcharts.
 
-- **[Kroki](https://github.com/yuzutech/kroki)** [![GitHub stars](https://img.shields.io/github/stars/yuzutech/kroki?style=social&color=white)](https://github.com/yuzutech/kroki/stargazers)  
+- **[Kroki](https://github.com/yuzutech/kroki)** [![GitHub_Stars](https://img.shields.io/github/stars/yuzutech/kroki?style=social&color=white)](https://github.com/yuzutech/kroki/stargazers)  
   Unified open-source API gateway converting plain-text diagram definitions across 20+ engines (Mermaid, PlantUML, D2, Graphviz, C4, Structurizr) into SVG/PNG.
 
-- **[tbls](https://github.com/k1LoW/tbls)** [![GitHub stars](https://img.shields.io/github/stars/k1LoW/tbls?style=social&color=white)](https://github.com/k1LoW/tbls/stargazers)  
+- **[tbls](https://github.com/k1LoW/tbls)** [![GitHub_Stars](https://img.shields.io/github/stars/k1LoW/tbls?style=social&color=white)](https://github.com/k1LoW/tbls/stargazers)  
   CI-friendly database documentation tool that automatically generates ER diagrams and schema docs in Markdown/SVG from live databases.
 
-- **[Rover](https://github.com/im2nguyen/rover)** [![GitHub stars](https://img.shields.io/github/stars/im2nguyen/rover?style=social&color=white)](https://github.com/im2nguyen/rover/stargazers)  
+- **[Rover](https://github.com/im2nguyen/rover)** [![GitHub_Stars](https://img.shields.io/github/stars/im2nguyen/rover?style=social&color=white)](https://github.com/im2nguyen/rover/stargazers)  
   Interactive Terraform visualizer that parses execution plans and state files into a navigable web UI of cloud resources and dependencies.
 
-- **[Pydeps](https://github.com/thebjorn/pydeps)** [![GitHub stars](https://img.shields.io/github/stars/thebjorn/pydeps?style=social&color=white)](https://github.com/thebjorn/pydeps/stargazers)  
+- **[Pydeps](https://github.com/thebjorn/pydeps)** [![GitHub_Stars](https://img.shields.io/github/stars/thebjorn/pydeps?style=social&color=white)](https://github.com/thebjorn/pydeps/stargazers)  
   Python module dependency visualization tool that generates clean dependency graphs using Graphviz.
 
-- **[Inframap](https://github.com/cycloidio/inframap)** [![GitHub stars](https://img.shields.io/github/stars/cycloidio/inframap?style=social&color=white)](https://github.com/cycloidio/inframap/stargazers)  
+- **[Inframap](https://github.com/cycloidio/inframap)** [![GitHub_Stars](https://img.shields.io/github/stars/cycloidio/inframap?style=social&color=white)](https://github.com/cycloidio/inframap/stargazers)  
   Open-source CLI reading Terraform `.tfstate` or HCL files to generate clean, human-readable cloud infrastructure architecture diagrams.
 
-- **[SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler)** [![GitHub stars](https://img.shields.io/github/stars/schemacrawler/SchemaCrawler?style=social&color=white)](https://github.com/schemacrawler/SchemaCrawler/stargazers)  
+- **[SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler)** [![GitHub_Stars](https://img.shields.io/github/stars/schemacrawler/SchemaCrawler?style=social&color=white)](https://github.com/schemacrawler/SchemaCrawler/stargazers)  
   Free database schema discovery and comprehension tool that generates ER diagrams and dependency graphs.
 
-- **[Isoflow](https://github.com/markmanx/isoflow)** [![GitHub stars](https://img.shields.io/github/stars/markmanx/isoflow?style=social&color=white)](https://github.com/markmanx/isoflow/stargazers)  
+- **[Isoflow](https://github.com/markmanx/isoflow)** [![GitHub_Stars](https://img.shields.io/github/stars/markmanx/isoflow?style=social&color=white)](https://github.com/markmanx/isoflow/stargazers)  
   Open-source React library for creating crisp isometric 3D network and cloud infrastructure diagrams.
 
 - **[Graphviz](https://gitlab.com/graphviz/graphviz)**  
